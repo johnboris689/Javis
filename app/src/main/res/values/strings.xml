@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Baby</string>
+    <string name="accessibility_description">Baby can assist with accessibility actions when you explicitly enable this service.</string>
+</resources>
